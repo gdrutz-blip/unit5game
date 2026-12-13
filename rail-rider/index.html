@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Rail Rider · Rio's Skate Park</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="game-page" data-game="rail-rider" data-bank="l1">
+  <header class="topbar">
+    <a class="back" href="../">← Park map</a>
+    <h1>🛹 Rail Rider</h1>
+    <span class="score" id="score" aria-live="polite"></span>
+  </header>
+
+  <main class="game">
+    <p class="key-move"><strong>Key move:</strong> A straight line is 180° and angles across an X are equal. On parallel rails, F and Z angles are equal and C angles add to 180°.</p>
+
+    <section id="play">
+      <div class="progress-row">
+        <span id="progress-label"></span>
+        <progress id="progress" max="6" value="0"></progress>
+      </div>
+
+      <form id="qform" novalidate>
+        <div id="question"></div>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+        <div class="actions">
+          <button type="submit" class="btn primary" id="check">Check</button>
+          <button type="button" class="btn primary" id="next" hidden>Next →</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="summary" class="summary" hidden></section>
+
+    <noscript><p class="feedback show">This game needs JavaScript turned on.</p></noscript>
+  </main>
+
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/figures.js"></script>
+  <script src="../assets/js/toolkit.js"></script>
+  <script src="../assets/js/lessons/l1.js"></script>
+  <script src="../assets/js/play.js"></script>
+</body>
+</html>
