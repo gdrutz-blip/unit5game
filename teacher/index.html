@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Teacher Page · Rio's Skate Park</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="game-page teacher-page">
+  <header class="topbar">
+    <a class="back" href="../">← Park map</a>
+    <h1>Teacher page</h1>
+  </header>
+
+  <main class="game teacher">
+    <section class="share-card">
+      <div class="share-text">
+        <h2>Share the site</h2>
+        <p class="site-url">gdrutz-blip.github.io/unit5game</p>
+        <p>Post the link in Google Classroom, or write it on the board. Students type the address on a Chromebook or a phone.</p>
+        <div class="actions no-print">
+          <button type="button" class="btn primary" id="print-page">Print this page</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use it</h2>
+      <ul>
+        <li><strong>After each lesson:</strong> every lesson (Day 1 and Day 2) has its own game. Students play it to review, in class as an early-finisher task or at home.</li>
+        <li><strong>At home:</strong> post the link in Google Classroom with the lesson’s game named, for example “Play Blueprint after Lesson 6.”</li>
+        <li><strong>Mid-unit review:</strong> the Halfway Boss mixes Lessons 1 to 5.</li>
+        <li><strong>Unit review:</strong> students pick the games for the lessons they found hardest, then try the Grand Opening Boss. It mixes all 9 lessons and asks them to pick the tool first.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How each game works</h2>
+      <ul>
+        <li>Each round has 6 questions (the Grand Opening Boss has 8). The numbers are new every time and kept friendly for no-calculator work: every square root is a whole number.</li>
+        <li>After <strong>one</strong> wrong try, students get a hint that uses the lesson’s key move. Many common mistakes get their own feedback, for example n × 180 for the angle sum, using F/Z/C on lines that aren’t parallel, turning clockwise instead of counterclockwise, multiplying area by k instead of k², adding a column instead of taking the tallest stack, or adding the sides instead of the squares.</li>
+        <li>After a <strong>second</strong> wrong try, the game shows the worked solution. Students can then press <strong>Try a similar one</strong> for the same kind of question with new numbers. Practice questions don’t change their points.</li>
+        <li>Scoring: 2 points for a first-try answer, 1 for a second try. A finished round earns 1 to 3 stars, and the stop on the park map gets a star.</li>
+        <li>Points are typed with a comma, for example <code>(−2, 4)</code> or just <code>-2, 4</code>. Scale factors can be typed as <code>1/2</code> or <code>0.5</code>.</li>
+        <li>Diagrams (parallel rails, polygons, grids, mat plans, right triangles) are drawn on the page, with a text description for screen readers.</li>
+        <li>There are no timers. Nothing flashes.</li>
+        <li><strong>Toolkit instead of a calculator:</strong> Unit 5 is calculator-free, so every game has a 📐 Toolkit button with the same moves as the paper Toolkit: angle facts, the polygon table, grid rules, measurement moves, perfect squares to 25² and “Which tool?”. It is closed until a student opens it.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The games</h2>
+      <div class="table-wrap">
+        <table class="teacher-table">
+          <thead><tr><th scope="col">Lesson</th><th scope="col">Game</th><th scope="col">Expectation</th><th scope="col">Students practise</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><a href="../rail-rider/">Rail Rider</a></td><td>E2.2</td><td>Straight-line and opposite angles, naming F, Z and C pairs, finding angles on parallel rails, deciding whether lines are parallel, and solving for x.</td></tr>
+            <tr><td>2</td><td><a href="../deck-builder/">Deck Builder</a></td><td>E2.2</td><td>The angle sum (n − 2) × 180°, each angle of a regular polygon, a missing angle, exterior angles, and the number of sides from the sum or from one angle.</td></tr>
+            <tr><td>3</td><td><a href="../plaza-tiles/">Plaza Tiles</a></td><td>E1.1</td><td>Which regular polygons tessellate, how many meet at a point, whether a mix of tiles fits at a point (gap, fit or overlap), and why any quadrilateral tessellates.</td></tr>
+            <tr><td>4</td><td><a href="../grid-moves/">Grid Moves</a></td><td>E1.4</td><td>Translations, reflections in the x- and y-axes, rotations of 180° and 90° counterclockwise, moving a triangle’s corner, and naming the move from a picture.</td></tr>
+            <tr><td>5</td><td><a href="../poster-zoom/">Poster Zoom</a></td><td>E1.4</td><td>Dilating a point by k, finding k, new lengths, area × k², enlargement or reduction (angles stay the same), and a rectangle on the grid.</td></tr>
+            <tr><td>Mid-unit</td><td><a href="../halfway-boss/">Halfway Boss (boss)</a></td><td>E1.1, E1.4, E2.2</td><td>A mix of Lessons 1 to 5, plus a “Which tool?” question like the Toolkit’s table.</td></tr>
+            <tr><td>6</td><td><a href="../blueprint/">Blueprint</a></td><td>E1.3</td><td>Plan to real and back, real area (real lengths first), finding the scale, redrawing at a new scale, and real perimeter.</td></tr>
+            <tr><td>7</td><td><a href="../bleacher-views/">Bleacher Views</a></td><td>E1.2</td><td>Mat plans: total cubes, front view, right side view (front row on the left), top view, picking the front view, and a scale model.</td></tr>
+            <tr><td>8</td><td><a href="../square-up/">Square Up</a></td><td>E2.4</td><td>Squares on the sides of a right triangle, the hypotenuse from square areas, is it a right triangle, which side is the hypotenuse, and catching the “add the sides” mistake.</td></tr>
+            <tr><td>9</td><td><a href="../shortcut-run/">Shortcut Run</a></td><td>E2.4</td><td>Hypotenuse and leg problems, rectangle diagonals, ladders, how much a shortcut saves, and the distance between two grid points.</td></tr>
+            <tr><td>Review</td><td><a href="../grand-opening/">Grand Opening Boss (boss)</a></td><td>All</td><td>Problems from all 9 lessons in the order of the test, with two “Which tool?” questions.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Matches the Unit 5 materials</h2>
+      <ul>
+        <li>The story is the unit’s: Rio builds a new skate park, with rails, decks, a plaza, posters, plans and bleachers.</li>
+        <li>Parallel-line angles use the lessons’ F, Z and C names. Grid moves use the same rules as the Toolkit.</li>
+        <li>Pythagorean questions use the same whole-number triangles as the lessons and test (like 3-4-5, 5-12-13, 8-15-17 and 7-24-25), so no calculator is needed.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <ul>
+        <li>No logins, no accounts and no names. Nothing students type is sent anywhere. The site is set up to block it from contacting any server.</li>
+        <li>Stars are saved only in the browser on that device. On a shared Chromebook, use <strong>Reset my stars</strong> at the bottom of the home screen.</li>
+        <li>Because stars stay on the device, the site can’t show you student results. Ask students to show you their stars, or use your exit tickets.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="../assets/js/teacher.js"></script>
+</body>
+</html>

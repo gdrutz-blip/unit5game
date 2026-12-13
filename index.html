@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Rio's Skate Park</title>
+  <meta name="description" content="Grade 8 Unit 5 practice games: geometry and measurement at Rio's Skate Park.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="home">
+  <header class="home-header">
+    <h1>Rio's Skate Park</h1>
+    <p class="lede">Unit 5: Geometry and Measurement. Help Rio build the new skate park: pick a stop to play after each lesson. No calculator needed: open the 📐 Toolkit in any game.</p>
+  </header>
+
+  <main>
+    <div class="cabinet">
+      <div class="marquee" aria-hidden="true">PARK MAP · PICK A STOP</div>
+      <div class="screen">
+        <ol class="tiles" aria-label="Games">
+          <li>
+            <a class="tile live" href="rail-rider/" data-game="rail-rider">
+              <span class="tile-lesson">Lesson 1</span>
+              <span class="tile-icon" aria-hidden="true">🛹</span>
+              <span class="tile-name">Rail Rider</span>
+              <span class="tile-skill">Angles and parallel lines</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="deck-builder/" data-game="deck-builder">
+              <span class="tile-lesson">Lesson 2</span>
+              <span class="tile-icon" aria-hidden="true">🪵</span>
+              <span class="tile-name">Deck Builder</span>
+              <span class="tile-skill">Angles in polygons</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="plaza-tiles/" data-game="plaza-tiles">
+              <span class="tile-lesson">Lesson 3</span>
+              <span class="tile-icon" aria-hidden="true">🧱</span>
+              <span class="tile-name">Plaza Tiles</span>
+              <span class="tile-skill">Tessellations</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="grid-moves/" data-game="grid-moves">
+              <span class="tile-lesson">Lesson 4</span>
+              <span class="tile-icon" aria-hidden="true">🧭</span>
+              <span class="tile-name">Grid Moves</span>
+              <span class="tile-skill">Translate, reflect, rotate</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="poster-zoom/" data-game="poster-zoom">
+              <span class="tile-lesson">Lesson 5</span>
+              <span class="tile-icon" aria-hidden="true">🔍</span>
+              <span class="tile-name">Poster Zoom</span>
+              <span class="tile-skill">Dilations</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live boss" href="halfway-boss/" data-game="halfway-boss">
+              <span class="tile-lesson">Mid-unit · Boss</span>
+              <span class="tile-icon" aria-hidden="true">🛡️</span>
+              <span class="tile-name">Halfway Boss</span>
+              <span class="tile-skill">Lessons 1 to 5</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="blueprint/" data-game="blueprint">
+              <span class="tile-lesson">Lesson 6</span>
+              <span class="tile-icon" aria-hidden="true">📏</span>
+              <span class="tile-name">Blueprint</span>
+              <span class="tile-skill">Scale drawings</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="bleacher-views/" data-game="bleacher-views">
+              <span class="tile-lesson">Lesson 7</span>
+              <span class="tile-icon" aria-hidden="true">🧊</span>
+              <span class="tile-name">Bleacher Views</span>
+              <span class="tile-skill">Views and mat plans</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="square-up/" data-game="square-up">
+              <span class="tile-lesson">Lesson 8</span>
+              <span class="tile-icon" aria-hidden="true">⬛</span>
+              <span class="tile-name">Square Up</span>
+              <span class="tile-skill">The Pythagorean relationship</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="shortcut-run/" data-game="shortcut-run">
+              <span class="tile-lesson">Lesson 9</span>
+              <span class="tile-icon" aria-hidden="true">🏃</span>
+              <span class="tile-name">Shortcut Run</span>
+              <span class="tile-skill">Using the Pythagorean theorem</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live boss" href="grand-opening/" data-game="grand-opening">
+              <span class="tile-lesson">Unit review · Boss</span>
+              <span class="tile-icon" aria-hidden="true">🎉</span>
+              <span class="tile-name">Grand Opening Boss</span>
+              <span class="tile-skill">The whole unit</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+      <div class="controls" aria-hidden="true"><span class="stick"></span><span class="btn-dot a"></span><span class="btn-dot b"></span></div>
+    </div>
+  </main>
+
+  <footer class="home-footer">
+    <p>Your stars are saved on this device only. Nothing is sent anywhere.</p>
+    <button type="button" class="link-button" id="reset-progress">Reset my stars</button>
+    <p><a href="teacher/">For teachers: how to use this site</a></p>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
